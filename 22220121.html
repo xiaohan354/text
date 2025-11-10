@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>22220121</title>
+<meta name=“description” content="22220121">
+<script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aframe-physics-system@4.0.1/dist/aframe-physics-system.min.js"></script>
+</head>
+<body>
+
+<a-scene physics>
+<a-camera position="0 0.8 3.2" wasd-controls="acceleration: 500" look-controls></a-camera>
+<a-sky src="https://image.jimcdn.com/app/cms/image/transf/dimension=4096x4096:format=jpg/path/s32573cd9b09d35e8/image/id201a44260683c83/version/1679626537/image.jpg" rotation="0 -90 0"></a-sky>
+ <a-box width="1.8" depth="4" height="0.2" position="0 0 0" color="#001f4d" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="-0.8 -0.5 1.8" color="#888" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="0.8 -0.5 1.8" color="#888" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="-0.8 -0.5 -1.8" color="#888" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="0.8 -0.5 -1.8" color="#888" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="-0.8 -0.5 0" color="#888" static-body="restitution: 0"></a-box>
+ <a-box width="0.1" depth="0.1" height="0.8" position="0.8 -0.5 0" color="#888" static-body="restitution: 0"></a-box>
+
+ <a-plane width="1.8" height="0.4" rotation="0 0 0" position="0 0.2 0" color="#7BC8A4" material="side: double" opacity="0.5"static-body></a-plane>
+  <a-cylinder radius="0.2" height="0.03"  color="#d32f2f"  rotation="90 30 0" position="0.6 0.4 2.2"> </a-cylinder>
+  <a-cylinder position="0.6 0.15 2.2"  radius="0.04" height="0.25" rotation="0 0 0" color="#8B4513"> </a-cylinder>
+<a-sphere position="-0.2 1 1.8" radius="0.08" color="#FFFFFF"
+ dynamic-body="shape: sphere; radius: 0.02; mass: 0.002; restitution: 0.98; friction: 0.02"></a-sphere>
+</a-scene>
+
+</body>
+</html>
